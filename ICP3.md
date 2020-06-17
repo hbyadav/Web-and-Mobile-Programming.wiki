@@ -13,8 +13,8 @@
 ### made the page responsive
 ### imported and used new font look like in mock up screen.
 ### screensots as below:
-### full window
+### Half window
 ![](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-3/Documents/screenshots/sc1.png)
-### half window
+### Full window
 ![](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-3/Documents/screenshots/sc2.png)
 
