@@ -1,5 +1,5 @@
 # Title 1:
-## Description:
+### Description:
 ## Screenshots:
 ## Important code snippets:
 ## Learnings from the lesson:
