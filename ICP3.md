@@ -9,7 +9,7 @@
 
 # 2 RWD Task:
 ###  Created a page look like a mock Up page
-### followed TODO instaruction.
+### followed TODO instruction.
 ### made the page responsive
 ### imported and used new font look like in mock up screen.
 ### screensots as below:
