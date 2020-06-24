@@ -7,6 +7,9 @@
 ![sc4](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-5/Documents/todo_list/todo_sc_4.png)
 ![sc5](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-5/Documents/todo_list/todo_sc_5.png)
 ### Important code snippets:
+![code sc1](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-5/Documents/todo_list/code_sc_1.png)
+![code sc2](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-5/Documents/todo_list/code_sc_2.png)
+![code sc3](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-5/Documents/todo_list/code_sc_3.png)
 ### Learnings from the lesson:
 ### Issues with the lesson:
 
