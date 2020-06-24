@@ -11,8 +11,9 @@
 ![code sc2](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-5/Documents/todo_list/code_sc_2.png)
 ![code sc3](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-5/Documents/todo_list/code_sc_3.png)
 ### Learnings from the lesson:
+ I am able to learn creating service, using the service fro the client, binding the two way data.
 ### Issues with the lesson:
-
+N/A
 # Title 2:
 ### Description:
 ### Screenshots:
