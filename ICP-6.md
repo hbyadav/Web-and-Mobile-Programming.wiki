@@ -13,4 +13,6 @@
 ![sc 4](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-6/Documents/screenshots/sc4.png)
 ![sc 5](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-6/Documents/screenshots/sc5.png)
 ### Learnings from the lesson:
+I have learned two way data binding, different RST methods to call APIs and data structure of response. method to iterate over the responce data and binding to the UI.
 ### Issues with the lesson:
+There was no issues with the lesson. but I faced couple of issues while working on this ICP. one was with data binding and another was git commit. able to overcome with the help of TA. 
