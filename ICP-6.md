@@ -12,10 +12,5 @@
 ![sc 3](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-6/Documents/screenshots/sc3.png)
 ![sc 4](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-6/Documents/screenshots/sc4.png)
 ![sc 5](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-6/Documents/screenshots/sc5.png)
-![sc 6](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-6/Documents/screenshots/sc6.png)
-![sc 7](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-6/Documents/screenshots/sc7.png)
-![sc 8](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-6/Documents/screenshots/sc8.png)
-![sc 9](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-6/Documents/screenshots/sc9.png)
-![sc 10](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-6/Documents/screenshots/sc10.png)
 ### Learnings from the lesson:
 ### Issues with the lesson:
