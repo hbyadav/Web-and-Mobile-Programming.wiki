@@ -20,4 +20,4 @@
 ### Learnings from the lesson:
 This is very exciting application for me. I am able to learn CURD operations on MongoDB using angular and Bootstrap. I am able to design a database using Mondodb and also used Mongoose server to run the MOngoDB.
 ### Issues with the lesson:
-I had issue with database dign and implementing to get userdata to the database. also had hard timne to do edit functionaly.
+I had issue with database design and implementing to get userdata to the database. Also had hard timne to do edit functionality.
