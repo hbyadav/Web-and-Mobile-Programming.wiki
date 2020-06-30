@@ -8,12 +8,11 @@
 ![sc5](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-7/Documents/screenshots/sc_5.png)
 
 ### Important code snippets:
-![sc6](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-7/Documents/screenshots/sc_6.png)
+![sc6](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-7/Documents/screenshots/sc-6.png)
 ![sc7](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-7/Documents/screenshots/sc_7.png)
 ![sc8](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-7/Documents/screenshots/sc_8.png)
 ![sc9](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-7/Documents/screenshots/sc_9.png)
 ![sc10](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-7/Documents/screenshots/sc_10.png)
-![sc11](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-7/Documents/screenshots/sc_11.png)
 ![sc12](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-7/Documents/screenshots/sc_12.png)
 ![sc13](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-7/Documents/screenshots/sc_13.png)
 ![sc14](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-7/Documents/screenshots/sc_14.png)
