@@ -5,25 +5,24 @@ This is the main screen of the Pizza order app. Orform initial and filled are in
 ![home](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-9/Documents/mainScreen_1.png)
 <br/>
 ## Order Form - Initial
-<br/>
+
 ![formFilled](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-9/Documents/mainScreen_2.png)
 <br/>
 ## Order Form - Filled　　　　　　　　　　
 <br/>
-### Summary
-The order summary form is populated with the information entered on the order form screen (in a slightly different format). The user can then choose to back to the order form. It is worth noting here that the information is saved before switching from the order form activity in order to re-populate the form with current information (so the user does not have to re-enter it). 
+## Summary
+The order summary form is populated with the information entered on the order form screen.
 
-![summaryUI](https://user-images.githubusercontent.com/39749061/87112044-7f689300-c230-11ea-911e-1d69fc038113.PNG)
+![summaryUI](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-9/Documents/summaryScreen.png)
+<br/>
+## Order Summary
 
-**Order Summary**
+## Order Email
+Once the User hit the order button, it will send a email confirmation.
 
-### Order Email
-Once the user is satisfied with their order, they can tap the Order button to send a confirmation email. Here, a prompt opens to ask the user to choose an email app. After choosing, a new email is formed with the proper subject, recipient, and body (order summary). 
+![gmail](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-9/Documents/orderConfirmationEmailScreen.png)
+<br/>App Email Created
 
-![chooseMail](https://user-images.githubusercontent.com/39749061/87112050-81325680-c230-11ea-8486-54c5847251ab.PNG)
-![gmail](https://user-images.githubusercontent.com/39749061/87112029-7b3c7580-c230-11ea-90ce-c279156baa0e.PNG)
-
-**Choose Mail 　　　　　　　　　　　　　　　　　　　　App Email Created**
 ## Code
 ### Order Form
 The main activity of the application is the order form. The XML file is pretty straightforward. There are a few _textViews _and _editTextViews _for user prompts and input. There also four _checkboxes_, one for each topping choice. I used a linear layout with horizontal orientation to position the Order and Summary buttons next to each other. Each button triggers the corresponding button using the _onClick_ method.
