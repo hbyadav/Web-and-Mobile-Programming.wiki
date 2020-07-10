@@ -3,10 +3,13 @@
 This is the main screen of the Pizza order app. Orform initial and filled are in screen shots.
 
 ![home](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-9/Documents/mainScreen_1.png)
-**Order Form - Initial 
+<br/>
+## Order Form - Initial
+<br/>
 ![formFilled](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-9/Documents/mainScreen_2.png)
-**Order Form - Filled　　　　　　　　　　
-
+<br/>
+## Order Form - Filled　　　　　　　　　　
+<br/>
 ### Summary
 The order summary form is populated with the information entered on the order form screen (in a slightly different format). The user can then choose to back to the order form. It is worth noting here that the information is saved before switching from the order form activity in order to re-populate the form with current information (so the user does not have to re-enter it). 
 
