@@ -1,10 +1,9 @@
 # Mobile ICP 9
-## User Interface
-### Order Form
-I adjusted to fonts and colors to make the app a little more presentable and "feel like" a pizza ordering app. I added titles and descriptions to each section to let user know what to do on each. On the home page, the user can enter their name, email, topping choices, and quantity. From there, they can choose to view an order summary or submit their order with an email receipt. 
+### main Screen
+This is the main screen of the Pizza order app. Orform initial and filled are in screen shots.
 
-![home](https://user-images.githubusercontent.com/39749061/87112033-7d063900-c230-11ea-8258-326337f115ae.PNG)
-![formFilled](https://user-images.githubusercontent.com/39749061/87112027-78da1b80-c230-11ea-8434-3f7d51939056.PNG)
+![home](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-9/Documents/mainScreen_1.png)
+![formFilled](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-9/Documents/mainScreen_2.png)
 
 **Order Form - Initial 　　　　　　　　　　　　　　　　　　　　　Order Form - Filled**
 
