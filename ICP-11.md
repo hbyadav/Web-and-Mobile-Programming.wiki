@@ -35,7 +35,7 @@ In the startRecording method that I had to update, I first constructed a new Med
 When the user clicks the Storage button on the main screen, they are brought to the appropriate screen. They can then enter text in the given text field to add to the "page's" file on their device. The save button saves the data to the file, while the open button reads the full data within the file.
 <br>
 File storage screen:<br>
-![Storage](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-11/Documents/audioRecording.png)
+![Storage](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-11/Documents/save.png)
 
 I used three main functions in the code for this section. First, I created a method to save data to a file. This creates a FileOutputStream object that references the Storage file on the device for the app. It then gets the text value of the string entered by the user in the text field and append it to the end of the file. A new line character is also appended to separate the entries. The file is then closed. 
 
@@ -43,11 +43,11 @@ I used three main functions in the code for this section. First, I created a met
 Second, I created a function to read data from the file. This creates a FileInputStream object that opens the Storage file. It then uses an InputStreamReader to pull the file data. This is read by a Buffered Reader. Finally, the string version of the StringBuilder is assigned to the text of the display TextView. This view is then set to visible on the layout.
 
 <br>
-![](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-11/Documents/LocationAcivity.png)
+![location](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-11/Documents/LocationAcivity.png)
 <br>
-![](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-11/Documents/StorageActivity.png)
+![storage](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-11/Documents/StorageActivity.png)
 <br>
-![](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-11/Documents/cameraActivity.png)
+![camera](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-11/Documents/cameraActivity.png)
 
 
 
