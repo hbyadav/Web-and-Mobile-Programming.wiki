@@ -43,11 +43,11 @@ I used three main functions in the code for this section. First, I created a met
 Second, I created a function to read data from the file. This creates a FileInputStream object that opens the Storage file. It then uses an InputStreamReader to pull the file data. This is read by a Buffered Reader. Finally, the string version of the StringBuilder is assigned to the text of the display TextView. This view is then set to visible on the layout.
 
 <br>
-　![](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-11/Documents/LocationAcivity.png)
+![](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-11/Documents/LocationAcivity.png)
 <br>
 ![](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-11/Documents/StorageActivity.png)
 <br>
-https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-11/Documents/cameraActivity.png
+![](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-11/Documents/cameraActivity.png)
 
 
 
