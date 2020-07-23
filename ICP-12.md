@@ -27,11 +27,12 @@ I am able to implement Update and Delete function for Employees list using SQLit
 ### Screenshots:
 ![Save view](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-12/Documents/SQLite/beforeSaveView.png)
 
-![Search View](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-12/Documents/SQLite/serachView.png)
-
 ![After Save](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-12/Documents/SQLite/afterSaveAction.png)
 
 ![Update View](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-12/Documents/SQLite/updateView.png)
+
+![Search View After Update](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-12/Documents/SQLite/serachView.png)
+
 
 ![after delete](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-12/Documents/SQLite/afterDeleteAction.png)
 
