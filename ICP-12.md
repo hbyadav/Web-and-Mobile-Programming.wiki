@@ -37,5 +37,12 @@ I am able to implement Update and Delete function for Employees list using SQLit
 
 
 ### Important code snippets:
-### Learnings from the lesson:
-### Issues with the lesson:
+
+![Adapter Listner](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-12/Documents/SQLite/updateAndDeleteAdapterListner.png)
+
+![Update and Delete Buttons](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-12/Documents/SQLite/updateAndDeleteButtons.png)
+
+
+![Update and Delete Functions](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-12/Documents/SQLite/updateAndDeleteFunction.png)
+
+![Update Button](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-12/Documents/SQLite/updateButton.png)
