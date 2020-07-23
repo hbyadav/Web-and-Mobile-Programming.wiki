@@ -18,7 +18,7 @@ This ICP part is to implement the Firebase logout Authentication implementation.
 ![Logout Event handling](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-12/Documents/Firebase/logoutEventHandling.png)
 
 ### Learnings from the lesson:
-### Issues with the lesson:
+while working on this lession , I am able to learn the Login and Logout implementation using Firebase Authentication.
 
 # Title 2:
 ### Description:
