@@ -14,5 +14,9 @@ This ICP is to Create a Speech-To-Text recognition Android app for Medical assis
 
 ![current time](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-13/Documents/time.png)
 ### Important code snippets:
+
+![Main Activity class](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-13/Documents/codeActivity.png)
+
+![code view](https://github.com/hbyadav/Web-and-Mobile-Programming/blob/master/ICP-13/Documents/code_view.png)
 ### Learnings from the lesson:
 ### Issues with the lesson:
